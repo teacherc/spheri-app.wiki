@@ -36,10 +36,11 @@ docker push {REPO LINK FROM REGISTRY}/spheri-cloud:{GIVEN TAG}
 ```
 
 - [ ]  Check and see if the image is in the Artifact Registry repo
+- [ ]  Make sure secrets have been updated in Google Secret Manager 
 
 **Direct Deploy**
 
-- [ ]  Add the image as a revision and deploy
+- [ ]  Add the image as a revision and deploy (remember to apply secrets)
 - [ ]  Test that it works
 
 **Coming soon**
